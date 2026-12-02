@@ -1,6 +1,109 @@
 [
   {
     "source": "BBC Sport",
+    "title": "Premier League panel backs Yoro red despite FA overturning ban",
+    "url": "https://www.bbc.com/sport/football/articles/cqm2jv435g2po",
+    "category": "injury",
+    "emoji_tag": "⚽",
+    "core_event": "BBC Sport 报道了这一伤病 / 停赛动态。Premier League panel backs Yoro red despite FA overturning ban",
+    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Premier League",
+      "Yoro"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Did Man City make a mistake in selling Trafford to Leeds?",
+    "url": "https://www.bbc.com/sport/football/articles/cm3vgnznd6zqo",
+    "category": "transfer",
+    "emoji_tag": "🩵",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Did Man City make a mistake in selling Trafford to Leeds?",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
+    "key_players": [
+      "Did Man City",
+      "Trafford",
+      "Leeds"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Liverpool offer Mac Allister new deal - Thursday's gossip",
+    "url": "https://www.bbc.com/sport/football/articles/cqm2l1rlgkpwo",
+    "category": "transfer",
+    "emoji_tag": "🔴",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Liverpool offer Mac Allister new deal - Thursday's gossip",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
+    "key_players": [
+      "Liverpool",
+      "Mac Allister",
+      "Thursday"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Boy, 10, removed from stadium over alleged racial abuse",
+    "url": "https://www.bbc.com/news/articles/cm1dvzz7pxw6o",
+    "category": "transfer",
+    "emoji_tag": "⚽",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Boy, 10, removed from stadium over alleged racial abuse",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
+    "key_players": []
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Parker unsure how long Bowen might be sidelined",
+    "url": "https://www.bbc.com/sport/football/articles/ckpqr4pp8dwro",
+    "category": "injury",
+    "emoji_tag": "⚽",
+    "core_event": "BBC Sport 报道了这一伤病 / 停赛动态。Parker unsure how long Bowen might be sidelined",
+    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Parker",
+      "Bowen"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Caf shifting focus from 'extraordinary situation' in Afcon final",
+    "url": "https://www.bbc.com/sport/football/articles/cxj051nm788qo",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 BBC Sport 的赛事报道。Caf shifting focus from 'extraordinary situation' in Afcon final",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Afcon"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "American dream: The growing MLS influence in the Championship",
+    "url": "https://www.bbc.com/sport/football/articles/cmp86e979edpo",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 BBC Sport 的赛事报道。American dream: The growing MLS influence in the Championship",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "American",
+      "Championship"
+    ]
+  },
+  {
+    "source": "BBC Sport",
     "title": "Man City's guilty verdict and the growing concerns of their players",
     "url": "https://www.bbc.com/sport/football/articles/cm702j22zwp3o",
     "category": "match_report",
@@ -15,249 +118,231 @@
   },
   {
     "source": "BBC Sport",
-    "title": "Man City contact Pro Ref over five incidents in Arsenal draw",
-    "url": "https://www.bbc.com/sport/football/articles/c68x019reje4o",
+    "title": "Live . Premier League 63 minutes 63' Chelsea Chelsea 0 C Palace Crystal Palace 1",
+    "url": "https://www.bbc.com/sport/football/live/cqn0drl8yezzt",
+    "category": "match_report",
+    "emoji_tag": "🔵",
+    "core_event": "来自 BBC Sport 的赛事报道。Live . Premier League 63 minutes 63' Chelsea Chelsea 0 C Palace Crystal Palace 1",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Live",
+      "Premier League",
+      "Chelsea Chelsea",
+      "Palace Crystal Palace"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Live . Premier League 51 minutes 51' Hull City Hull City 1 N Forest Nottingham Forest 1",
+    "url": "https://www.bbc.com/sport/football/live/c6z0k87elgj3t",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 BBC Sport 的赛事报道。Live . Premier League 51 minutes 51' Hull City Hull City 1 N Forest Nottingham Forest 1",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Live",
+      "Premier League",
+      "Hull City Hull",
+      "City"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Live . Premier League 62 minutes 62' Liverpool Liverpool 1 Sunderland Sunderland 1",
+    "url": "https://www.bbc.com/sport/football/live/cxlyl9ndzdz9t",
     "category": "match_report",
     "emoji_tag": "🔴",
-    "core_event": "来自 BBC Sport 的赛事报道。Man City contact Pro Ref over five incidents in Arsenal draw",
-    "tactical_financial_impact": "平局结果对积分榜的影响需结合其他竞争对手的战绩综合判断。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Man City",
-      "Pro Ref",
-      "Arsenal"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "What are the rules on red-card suspensions?",
-    "url": "https://www.bbc.com/sport/articles/c64gnpek0ljdo",
-    "category": "injury",
-    "emoji_tag": "⚽",
-    "core_event": "BBC Sport 报道了这一伤病 / 停赛动态。What are the rules on red-card suspensions?",
-    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": []
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Brazil legend Neymar passes 500 career goals",
-    "url": "https://www.bbc.com/sport/football/articles/ckge35g3945yo",
-    "category": "match_report",
-    "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。Brazil legend Neymar passes 500 career goals",
+    "core_event": "来自 BBC Sport 的赛事报道。Live . Premier League 62 minutes 62' Liverpool Liverpool 1 Sunderland Sunderland 1",
     "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Brazil",
-      "Neymar"
+      "Live",
+      "Premier League",
+      "Liverpool Liverpool",
+      "Sunderland Sunderland"
     ]
   },
   {
     "source": "BBC Sport",
-    "title": "West Ham's Bowen might face lengthy injury lay-off",
-    "url": "https://www.bbc.com/sport/football/articles/cmp3vxq7y4yqo",
-    "category": "injury",
-    "emoji_tag": "⚒️",
-    "core_event": "BBC Sport 报道了这一伤病 / 停赛动态。West Ham's Bowen might face lengthy injury lay-off",
-    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "West Ham",
-      "Bowen"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "The part-timers who won three Wembley finals in a row",
-    "url": "https://www.bbc.com/sport/football/articles/c6y4z21xelk4o",
-    "category": "match_report",
-    "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。The part-timers who won three Wembley finals in a row",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Wembley"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Arsenal had more than 20 players on shortlist to capitalise on title win",
-    "url": "https://www.bbc.com/sport/football/articles/cz7z09v9pp1o",
-    "category": "match_report",
-    "emoji_tag": "🔴",
-    "core_event": "来自 BBC Sport 的赛事报道。Arsenal had more than 20 players on shortlist to capitalise on title win",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Arsenal"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "73 goals from dropping deep - we ask Kane to break down how he did it",
-    "url": "https://www.bbc.com/sport/articles/cx2z7rjn2p2o",
-    "category": "match_report",
-    "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。73 goals from dropping deep - we ask Kane to break down how he did it",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Kane"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Life as a Wag in the transfer window",
-    "url": "https://www.bbc.com/sport/football/articles/cx2jpgj24vlo",
-    "category": "transfer",
-    "emoji_tag": "💰",
-    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Life as a Wag in the transfer window",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 2,
-    "gossip_label": "野史流言",
-    "key_players": [
-      "Life"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
-    "url": "https://www.bbc.com/sport/football/articles/c9m2j7nxg8kmo",
-    "category": "match_report",
-    "emoji_tag": "🔴",
-    "core_event": "来自 BBC Sport 的赛事报道。Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
-    "tactical_financial_impact": "平局结果对积分榜的影响需结合其他竞争对手的战绩综合判断。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Blatant",
-      "Foul",
-      "Hair",
-      "Man City"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Did VAR fail Man City? Audio, 45 minutes Did VAR fail Man City?",
-    "url": "https://www.bbc.com/sounds/play/p0pqk4wf",
+    "title": "Live . Premier League 62 minutes 62' Man City Manchester City 2 Leeds Leeds United 0",
+    "url": "https://www.bbc.com/sport/football/live/cmlyw1l747jgt",
     "category": "match_report",
     "emoji_tag": "🩵",
-    "core_event": "来自 BBC Sport 的赛事报道。Did VAR fail Man City? Audio, 45 minutes Did VAR fail Man City?",
+    "core_event": "来自 BBC Sport 的赛事报道。Live . Premier League 62 minutes 62' Man City Manchester City 2 Leeds Leeds United 0",
     "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Man City",
-      "Audio"
+      "Live",
+      "Premier League",
+      "Man City Manchester",
+      "City"
     ]
   },
   {
     "source": "BBC Sport",
-    "title": "Who is close to a yellow card suspension in Champions League?",
-    "url": "https://www.bbc.com/sport/football/articles/c54g1vpypgw3o",
-    "category": "injury",
-    "emoji_tag": "⚽",
-    "core_event": "BBC Sport 报道了这一伤病 / 停赛动态。Who is close to a yellow card suspension in Champions League?",
-    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
+    "title": "Live . Premier League 36 minutes 36' A Villa Aston Villa 0 Everton Everton 1",
+    "url": "https://www.bbc.com/sport/football/live/c34gnwqjxje2t",
+    "category": "match_report",
+    "emoji_tag": "🟣",
+    "core_event": "来自 BBC Sport 的赛事报道。Live . Premier League 36 minutes 36' A Villa Aston Villa 0 Everton Everton 1",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Champions League"
+      "Live",
+      "Premier League",
+      "Villa Aston Villa",
+      "Everton Everton"
     ]
   },
   {
     "source": "BBC Sport",
-    "title": "When is the Nations League quarter-final draw?",
-    "url": "https://www.bbc.com/sport/football/articles/cw20xnde3dyzo",
+    "title": "Live . Premier League 35 minutes 35' Bournemouth Bournemouth 0 Brighton Brighton & Hove Albion 0",
+    "url": "https://www.bbc.com/sport/football/live/c6x2wjl9m9y0t",
     "category": "match_report",
     "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。When is the Nations League quarter-final draw?",
-    "tactical_financial_impact": "平局结果对积分榜的影响需结合其他竞争对手的战绩综合判断。",
+    "core_event": "来自 BBC Sport 的赛事报道。Live . Premier League 35 minutes 35' Bournemouth Bournemouth 0 Brighton Brighton & Hove Albion 0",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Nations League"
+      "Live",
+      "Premier League",
+      "Bournemouth Bournemouth",
+      "Brighton Brighton"
     ]
   },
   {
     "source": "BBC Sport",
-    "title": "Which Premier League players are close to yellow-card suspensions?",
-    "url": "https://www.bbc.com/sport/articles/cr3wj7wg35pxo",
-    "category": "injury",
-    "emoji_tag": "⚽",
-    "core_event": "BBC Sport 报道了这一伤病 / 停赛动态。Which Premier League players are close to yellow-card suspensions?",
-    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
+    "title": "Live . Premier League 33 minutes 33' Brentford Brentford 0 Arsenal Arsenal 1",
+    "url": "https://www.bbc.com/sport/football/live/cw7v215qdq8yt",
+    "category": "match_report",
+    "emoji_tag": "🔴",
+    "core_event": "来自 BBC Sport 的赛事报道。Live . Premier League 33 minutes 33' Brentford Brentford 0 Arsenal Arsenal 1",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Which Premier League"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Read about our approach to external linking.",
-    "url": "https://www.bbc.co.uk/editorialguidelines/guidance/links-and-feeds",
-    "category": "transfer",
-    "emoji_tag": "⚽",
-    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Read about our approach to external linking.",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 2,
-    "gossip_label": "野史流言",
-    "key_players": [
-      "Read"
+      "Live",
+      "Premier League",
+      "Brentford Brentford",
+      "Arsenal Arsenal"
     ]
   },
   {
     "source": "The Guardian",
-    "title": "Man City Club complain to referees’ body and feel cheats verdict is affecting officials",
-    "url": "https://www.theguardian.com/football/2026/nov/30/manchester-city-feeling-in-squad-referees-no-favours-cheats-verdict-arsenal-premier-league",
+    "title": "Erling Haaland beats James Trafford for City's second goal",
+    "url": "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 The Guardian 的赛事报道。Erling Haaland beats James Trafford for City's second goal",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Erling Haaland",
+      "James Trafford",
+      "City"
+    ]
+  },
+  {
+    "source": "The Guardian",
+    "title": "Live scores Keep track of all Wednesday's goals and results",
+    "url": "https://www.theguardian.com/football/live",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 The Guardian 的赛事报道。Live scores Keep track of all Wednesday's goals and results",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Live",
+      "Keep",
+      "Wednesday"
+    ]
+  },
+  {
+    "source": "The Guardian",
+    "title": "Will Unwin ‘Toxic’ and ‘ludicrous’: dire form is feeding United fans’ sense of doom",
+    "url": "https://www.theguardian.com/football/2026/dec/02/toxic-and-ludicrous-dire-form-is-feeding-manchester-united-fans-sense-of-doom",
     "category": "transfer",
-    "emoji_tag": "🩵",
-    "core_event": "【官方】The Guardian 报道此次转会已正式完成。Man City Club complain to referees’ body and feel cheats verdict is affecting officials",
+    "emoji_tag": "⚽",
+    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。Will Unwin ‘Toxic’ and ‘ludicrous’: dire form is feeding United fans’ sense of doom",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
+    "key_players": [
+      "Will Unwin",
+      "Toxic",
+      "United"
+    ]
+  },
+  {
+    "source": "The Guardian",
+    "title": "Match report England close on Brazil spot after Stanway double against Ukraine",
+    "url": "https://www.theguardian.com/football/2026/dec/01/ukraine-england-womens-world-cup-playoff-first-leg-match-report",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 The Guardian 的赛事报道。Match report England close on Brazil spot after Stanway double against Ukraine",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Match",
+      "England",
+      "Brazil",
+      "Stanway"
+    ]
+  },
+  {
+    "source": "The Guardian",
+    "title": "‘Toxic’ and ‘ludicrous’: dire form is feeding Manchester United fans’ sense of doom",
+    "url": "https://www.theguardian.com/football/2026/dec/02/toxic-and-ludicrous-dire-form-is-feeding-manchester-united-fans-sense-of-doom",
+    "category": "transfer",
+    "emoji_tag": "🔴",
+    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。‘Toxic’ and ‘ludicrous’: dire form is feeding Manchester United fans’ sense of doom",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
+    "key_players": [
+      "Toxic",
+      "Manchester United"
+    ]
+  },
+  {
+    "source": "The Guardian",
+    "title": "Grimsby ban 10-year-old boy ejected from stadium after report of racial abuse",
+    "url": "https://www.theguardian.com/football/2026/dec/02/colchester-grimsby-two-players-cut-smashed-glass-one-racially-abused",
+    "category": "injury",
+    "emoji_tag": "⚽",
+    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。Grimsby ban 10-year-old boy ejected from stadium after report of racial abuse",
+    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Grimsby"
+    ]
+  },
+  {
+    "source": "The Guardian",
+    "title": "Top Paramount officials and Russia-based mercenary held secret talks during Warner Bros bidding war",
+    "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/02/paramount-skydance-russia-mercenary",
+    "category": "transfer",
+    "emoji_tag": "⚽",
+    "core_event": "【官方】The Guardian 报道此次转会已正式完成。Top Paramount officials and Russia-based mercenary held secret talks during Warner Bros bidding war",
     "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
     "gossip_rating": 5,
     "gossip_label": "官方确认",
     "key_players": [
-      "Man City Club"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "Moving the Goalposts Sign up for our free women’s football email",
-    "url": "https://www.theguardian.com/football/2022/mar/22/sign-up-for-our-new-womens-football-newsletter-moving-the-goalposts",
-    "category": "transfer",
-    "emoji_tag": "⚽",
-    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。Moving the Goalposts Sign up for our free women’s football email",
-    "tactical_financial_impact": "自由转会无需支付转会费，仅需考虑薪资成本，性价比极高。",
-    "gossip_rating": 2,
-    "gossip_label": "野史流言",
-    "key_players": [
-      "Moving",
-      "Goalposts Sign"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "David Squires on … the drama getting out of hand in Arsenal’s grudge draw with City",
-    "url": "https://www.theguardian.com/football/picture/2026/dec/01/david-squires-on-drama-arsenal-manchester-city-handball-controversy",
-    "category": "match_report",
-    "emoji_tag": "🔴",
-    "core_event": "来自 The Guardian 的赛事报道。David Squires on … the drama getting out of hand in Arsenal’s grudge draw with City",
-    "tactical_financial_impact": "平局结果对积分榜的影响需结合其他竞争对手的战绩综合判断。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "David Squires",
-      "Arsenal",
-      "City"
+      "Top Paramount",
+      "Russia",
+      "Warner Bros"
     ]
   }
 ]
