@@ -1,122 +1,177 @@
 [
   {
     "source": "BBC Sport",
-    "title": "Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix",
-    "url": "https://www.bbc.com/sport/football/articles/c623jrn9k9gjo",
-    "category": "injury",
-    "emoji_tag": "⚪",
-    "core_event": "BBC Sport 报道了这一伤病 / 停赛动态。Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix",
-    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
+    "title": "Two dodgy goals and a red card as West Ham draw at Sheff Utd",
+    "url": "https://www.bbc.com/sport/football/live/c9dr1zyz2r42t",
+    "category": "match_report",
+    "emoji_tag": "⚒️",
+    "core_event": "来自 BBC Sport 的赛事报道。Two dodgy goals and a red card as West Ham draw at Sheff Utd",
+    "tactical_financial_impact": "平局结果对积分榜的影响需结合其他竞争对手的战绩综合判断。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Missing",
-      "Maddison",
-      "De Zerbi",
-      "Spurs"
+      "West Ham",
+      "Sheff Utd"
     ]
   },
   {
     "source": "BBC Sport",
-    "title": "Bergvall equaliser earns Spurs point against Fulham",
-    "url": "https://www.bbc.com/sport/football/live/cmkgkq10klqlt",
+    "title": "'No plans' to loan out teenager Dowman - Arteta",
+    "url": "https://www.bbc.com/sport/football/articles/c6pw4ng7kg15o",
+    "category": "transfer",
+    "emoji_tag": "⚽",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。'No plans' to loan out teenager Dowman - Arteta",
+    "tactical_financial_impact": "租借操作灵活，不占永久薪资配额，是一种低风险补强策略。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
+    "key_players": [
+      "Dowman",
+      "Arteta"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Collins scores again as MK Dons beat Wycombe in FA Cup",
+    "url": "https://www.bbc.com/sport/football/live/c9zr51l1e3mlt",
     "category": "match_report",
-    "emoji_tag": "⚪",
-    "core_event": "来自 BBC Sport 的赛事报道。Bergvall equaliser earns Spurs point against Fulham",
+    "emoji_tag": "⚽",
+    "core_event": "来自 BBC Sport 的赛事报道。Collins scores again as MK Dons beat Wycombe in FA Cup",
     "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Bergvall",
-      "Spurs",
-      "Fulham"
+      "Collins",
+      "Dons",
+      "Wycombe"
     ]
   },
   {
     "source": "BBC Sport",
-    "title": "£65 for seven matches - Women's World Cup praised for not pricing out fans",
-    "url": "https://www.bbc.com/sport/football/articles/cmx29pk5nplvo",
+    "title": "The quickest FA Cup goal that will never be watched again",
+    "url": "https://www.bbc.com/sport/football/articles/c6z0knpdzvpyo",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 BBC Sport 的赛事报道。The quickest FA Cup goal that will never be watched again",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": []
+  },
+  {
+    "source": "BBC Sport",
+    "title": "No Italian scorer in Serie A - a quirk or a warning?",
+    "url": "https://www.bbc.com/sport/football/articles/c6ly5el9178do",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 BBC Sport 的赛事报道。No Italian scorer in Serie A - a quirk or a warning?",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "No Italian",
+      "Serie"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "O'Neill wants January signings to boost 'physically lightweight' Celtic",
+    "url": "https://www.bbc.com/sport/football/articles/cq8e053e8r33o",
     "category": "transfer",
     "emoji_tag": "⚽",
-    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。£65 for seven matches - Women's World Cup praised for not pricing out fans",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。O'Neill wants January signings to boost 'physically lightweight' Celtic",
     "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
     "gossip_rating": 2,
     "gossip_label": "野史流言",
     "key_players": [
-      "Women",
-      "World Cup"
+      "Neill",
+      "January",
+      "Celtic"
     ]
   },
   {
     "source": "BBC Sport",
-    "title": "Lamine Yamal out for a month with hamstring injury",
-    "url": "https://www.bbc.com/sport/football/articles/c5y4jg8dymdko",
-    "category": "injury",
-    "emoji_tag": "🚑",
-    "core_event": "BBC Sport 报道了这一伤病 / 停赛动态。Lamine Yamal out for a month with hamstring injury",
-    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Lamine Yamal"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "How Genk goalkeepers became envy of Europe",
-    "url": "https://www.bbc.com/sport/football/articles/cwr7gl1p8zvyo",
+    "title": "TCV: Derbies galore, and where is John? Audio, 60 minutes TCV: Derbies galore, and where is John?",
+    "url": "https://www.bbc.com/sounds/play/m00352d9",
     "category": "match_report",
     "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。How Genk goalkeepers became envy of Europe",
+    "core_event": "来自 BBC Sport 的赛事报道。TCV: Derbies galore, and where is John? Audio, 60 minutes TCV: Derbies galore, and where is John?",
     "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "How Genk",
-      "Europe"
+      "Derbies",
+      "John",
+      "Audio"
     ]
   },
   {
     "source": "BBC Sport",
-    "title": "Clarke 'one phone call away' from return to management",
-    "url": "https://www.bbc.com/sport/football/articles/c6lym1x7y0m2o",
-    "category": "injury",
+    "title": "'New chapter' for Gateshead as takeover completed",
+    "url": "https://www.bbc.com/sport/football/articles/cry86y2e87wno",
+    "category": "transfer",
     "emoji_tag": "⚽",
-    "core_event": "BBC Sport 报道了这一伤病 / 停赛动态。Clarke 'one phone call away' from return to management",
-    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
-    "gossip_rating": null,
-    "gossip_label": null,
+    "core_event": "【官方】BBC Sport 报道此次转会已正式完成。'New chapter' for Gateshead as takeover completed",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 5,
+    "gossip_label": "官方确认",
     "key_players": [
-      "Clarke"
+      "Gateshead"
     ]
   },
   {
     "source": "BBC Sport",
-    "title": "Cardiff boss sickened by racist abuse of Cabango",
-    "url": "https://www.bbc.com/sport/football/articles/crwy48w83e98o",
-    "category": "injury",
-    "emoji_tag": "⚽",
-    "core_event": "BBC Sport 报道了这一伤病 / 停赛动态。Cardiff boss sickened by racist abuse of Cabango",
-    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Cardiff",
-      "Cabango"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "What are the latest comeback wins in Premier League history?",
-    "url": "https://www.bbc.com/sport/football/articles/cwm2mylmn5m6o",
+    "title": "The part-timers who won three Wembley finals in a row",
+    "url": "https://www.bbc.com/sport/football/articles/c6y4z21xelk4o",
     "category": "match_report",
     "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。What are the latest comeback wins in Premier League history?",
+    "core_event": "来自 BBC Sport 的赛事报道。The part-timers who won three Wembley finals in a row",
     "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Premier League"
+      "Wembley"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Arsenal had more than 20 players on shortlist to capitalise on title win",
+    "url": "https://www.bbc.com/sport/football/articles/cz7z09v9pp1o",
+    "category": "match_report",
+    "emoji_tag": "🔴",
+    "core_event": "来自 BBC Sport 的赛事报道。Arsenal had more than 20 players on shortlist to capitalise on title win",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Arsenal"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "73 goals from dropping deep - we ask Kane to break down how he did it",
+    "url": "https://www.bbc.com/sport/articles/cx2z7rjn2p2o",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 BBC Sport 的赛事报道。73 goals from dropping deep - we ask Kane to break down how he did it",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Kane"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Life as a Wag in the transfer window",
+    "url": "https://www.bbc.com/sport/football/articles/cx2jpgj24vlo",
+    "category": "transfer",
+    "emoji_tag": "💰",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Life as a Wag in the transfer window",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
+    "key_players": [
+      "Life"
     ]
   },
   {
@@ -152,79 +207,47 @@
   },
   {
     "source": "BBC Sport",
-    "title": "Dortmund for the title? And who are the 'French Wrexham'? Audio, 51 minutes Dortmund for the title? And who are the 'French Wrexham'?",
-    "url": "https://www.bbc.com/sounds/play/p0prct0v",
-    "category": "match_report",
-    "emoji_tag": "🟡",
-    "core_event": "来自 BBC Sport 的赛事报道。Dortmund for the title? And who are the 'French Wrexham'? Audio, 51 minutes Dortmund for the title? And who are the 'French Wrexham'?",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Dortmund",
-      "French Wrexham",
-      "Audio"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Are Hearts having their own goal of season competition?",
-    "url": "https://www.bbc.com/sport/football/articles/c6y80j03gpz0o",
+    "title": "American dream: The growing MLS influence in the Championship",
+    "url": "https://www.bbc.com/sport/football/articles/cmp86e979edpo",
     "category": "match_report",
     "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。Are Hearts having their own goal of season competition?",
+    "core_event": "来自 BBC Sport 的赛事报道。American dream: The growing MLS influence in the Championship",
     "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Are Hearts"
+      "American",
+      "Championship"
     ]
   },
   {
-    "source": "BBC Sport",
-    "title": "Rangers beat Dundee United to stay two clear after 16 unbeaten",
-    "url": "https://www.bbc.com/sport/football/live/cw7v215qdqp1t",
-    "category": "match_report",
-    "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。Rangers beat Dundee United to stay two clear after 16 unbeaten",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Rangers",
-      "Dundee United"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Duran strikes again as Celtic win at Dundee to keep pace at top",
-    "url": "https://www.bbc.com/sport/football/live/c6x29x84j42zt",
-    "category": "match_report",
-    "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。Duran strikes again as Celtic win at Dundee to keep pace at top",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Duran",
-      "Celtic",
-      "Dundee"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Barcola finally 'arrives' for Liverpool - but Sunderland fury at opener",
-    "url": "https://www.bbc.com/sport/football/articles/cm36gzl6g5p1o",
+    "source": "The Guardian",
+    "title": "Manchester United Pochettino says team ‘not in best mental state’ before ‘must-win’ game",
+    "url": "https://www.theguardian.com/football/2026/dec/04/manchester-united-not-in-best-mental-state-before-must-win-visit-of-coventry",
     "category": "match_report",
     "emoji_tag": "🔴",
-    "core_event": "来自 BBC Sport 的赛事报道。Barcola finally 'arrives' for Liverpool - but Sunderland fury at opener",
+    "core_event": "来自 The Guardian 的赛事报道。Manchester United Pochettino says team ‘not in best mental state’ before ‘must-win’ game",
     "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Barcola",
-      "Liverpool",
-      "Sunderland"
+      "Manchester United Pochettino"
+    ]
+  },
+  {
+    "source": "The Guardian",
+    "title": "Premier League Pro Ref tells City penalty claim at Arsenal should have been reviewed",
+    "url": "https://www.theguardian.com/football/2026/dec/03/pro-ref-manchester-city-penalty-claim-reviewed-gyokeres-var",
+    "category": "match_report",
+    "emoji_tag": "🔴",
+    "core_event": "来自 The Guardian 的赛事报道。Premier League Pro Ref tells City penalty claim at Arsenal should have been reviewed",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Premier League Pro",
+      "City",
+      "Arsenal"
     ]
   },
   {
@@ -243,76 +266,92 @@
   },
   {
     "source": "The Guardian",
-    "title": "Pro Ref tells Manchester City penalty claim at Arsenal should have been reviewed",
-    "url": "https://www.theguardian.com/football/2026/dec/03/pro-ref-manchester-city-penalty-claim-reviewed-gyokeres-var",
+    "title": "Liverpool Van Dijk feels club museum visit helps players learn ‘good things and tragedy’",
+    "url": "https://www.theguardian.com/football/2026/dec/04/virgil-van-dijk-club-museum-visit-helps-players-learn-liverpool",
+    "category": "transfer",
+    "emoji_tag": "🔴",
+    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。Liverpool Van Dijk feels club museum visit helps players learn ‘good things and tragedy’",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
+    "key_players": [
+      "Liverpool Van Dijk"
+    ]
+  },
+  {
+    "source": "The Guardian",
+    "title": "Manchester United ‘not in best mental state’ before ‘must-win’ visit of Coventry",
+    "url": "https://www.theguardian.com/football/2026/dec/04/manchester-united-not-in-best-mental-state-before-must-win-visit-of-coventry",
     "category": "match_report",
     "emoji_tag": "🔴",
-    "core_event": "来自 The Guardian 的赛事报道。Pro Ref tells Manchester City penalty claim at Arsenal should have been reviewed",
+    "core_event": "来自 The Guardian 的赛事报道。Manchester United ‘not in best mental state’ before ‘must-win’ visit of Coventry",
     "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Pro Ref",
-      "Manchester City",
-      "Arsenal"
+      "Manchester United",
+      "Coventry"
     ]
   },
   {
     "source": "The Guardian",
-    "title": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
-    "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law",
-    "category": "transfer",
-    "emoji_tag": "⚽",
-    "core_event": "【官方】The Guardian 报道此次转会已正式完成。Trump signs Baaja energy permitting bill into law despite environmental concerns",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 5,
-    "gossip_label": "官方确认",
+    "title": "European football: Bayern scrape past Paderborn as Bologna hand Roma first defeat",
+    "url": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
+    "category": "match_report",
+    "emoji_tag": "🔴",
+    "core_event": "来自 The Guardian 的赛事报道。European football: Bayern scrape past Paderborn as Bologna hand Roma first defeat",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
     "key_players": [
-      "Trump",
-      "Baaja"
+      "European",
+      "Bayern",
+      "Paderborn",
+      "Bologna"
     ]
   },
   {
     "source": "The Guardian",
-    "title": "US Democrat flips Ohio house seat after 2,567 missing ballots discovered",
-    "url": "https://www.theguardian.com/us-news/2026/dec/03/ohio-democrat-fournier-schimmel-midterms",
+    "title": "Chained monkeys filmed picking coconuts prompts calls for Thai canned milk ban",
+    "url": "https://www.theguardian.com/world/2026/dec/04/monkey-labour-peta-consumer-ban-thai-canned-coconut-milk",
     "category": "injury",
     "emoji_tag": "⚽",
-    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。US Democrat flips Ohio house seat after 2,567 missing ballots discovered",
+    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。Chained monkeys filmed picking coconuts prompts calls for Thai canned milk ban",
     "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Democrat",
-      "Ohio"
+      "Chained",
+      "Thai"
     ]
   },
   {
     "source": "The Guardian",
-    "title": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
-    "url": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
-    "category": "transfer",
+    "title": "New York City chef dies after being beaten by teens in subway station",
+    "url": "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack",
+    "category": "match_report",
     "emoji_tag": "⚽",
-    "core_event": "【官方】The Guardian 报道此次转会已正式完成。Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 5,
-    "gossip_label": "官方确认",
+    "core_event": "来自 The Guardian 的赛事报道。New York City chef dies after being beaten by teens in subway station",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
     "key_players": [
-      "Head",
-      "Canada",
-      "Palestine"
+      "New York City"
     ]
   },
   {
     "source": "The Guardian",
-    "title": "‘I wish I’d thought of it myself’: how shower heat recovery stops money going down the drain",
-    "url": "https://www.theguardian.com/environment/2026/dec/03/how-shower-heat-recovery-belfast-switzerland",
+    "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
+    "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
     "category": "injury",
     "emoji_tag": "⚽",
-    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。‘I wish I’d thought of it myself’: how shower heat recovery stops money going down the drain",
+    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
     "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
     "gossip_rating": null,
     "gossip_label": null,
-    "key_players": []
+    "key_players": [
+      "France",
+      "Indigenous"
+    ]
   }
 ]
