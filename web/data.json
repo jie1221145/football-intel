@@ -1,62 +1,141 @@
 [
   {
     "source": "BBC Sport",
-    "title": "Man Utd unlikely to get Wilcox replacement before transfer window shuts",
-    "url": "https://www.bbc.com/sport/football/articles/c6g7l42881vvo",
+    "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+    "url": "https://www.bbc.com/sport/football/articles/cmd71pzd7x1yo",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 BBC Sport 的赛事报道。England, Spain and Kaka - what to expect from Women's World Cup draw",
+    "tactical_financial_impact": "平局结果对积分榜的影响需结合其他竞争对手的战绩综合判断。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "England",
+      "Spain",
+      "Kaka",
+      "Women"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Middlesbrough's Lankshear set to miss festive period",
+    "url": "https://www.bbc.com/sport/football/articles/cmvg2728zz8lo",
+    "category": "injury",
+    "emoji_tag": "⚽",
+    "core_event": "BBC Sport 报道了这一伤病 / 停赛动态。Middlesbrough's Lankshear set to miss festive period",
+    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Middlesbrough",
+      "Lankshear"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
+    "url": "https://www.bbc.com/sport/football/articles/cxr5gjzg5jp6o",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 BBC Sport 的赛事报道。San Siro day out turns into nightmare, but Sunderland 'still growing'",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "San Siro",
+      "Sunderland"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Will Celtic take Europa League chance after another late winner?",
+    "url": "https://www.bbc.com/sport/football/articles/c5vg2lk8km4eo",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 BBC Sport 的赛事报道。Will Celtic take Europa League chance after another late winner?",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Will Celtic",
+      "Europa League"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Too late to sign Fernandes? FPL gameweek 15 dilemmas",
+    "url": "https://www.bbc.com/sport/football/articles/cr868ey95edeo",
     "category": "transfer",
-    "emoji_tag": "🔴",
-    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Man Utd unlikely to get Wilcox replacement before transfer window shuts",
+    "emoji_tag": "⚽",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Too late to sign Fernandes? FPL gameweek 15 dilemmas",
     "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
     "gossip_rating": 2,
     "gossip_label": "野史流言",
     "key_players": [
-      "Man Utd",
-      "Wilcox"
+      "Fernandes"
     ]
   },
   {
     "source": "BBC Sport",
-    "title": "Emery signs new Villa deal until 2031",
-    "url": "https://www.bbc.com/sport/football/articles/c6z0v0r9n5vko",
+    "title": "Libya bids to host Afcon in 2031 or 2033",
+    "url": "https://www.bbc.com/sport/football/articles/ck05322ln8jro",
     "category": "transfer",
     "emoji_tag": "⚽",
-    "core_event": "【官方】BBC Sport 报道此次转会已正式完成。Emery signs new Villa deal until 2031",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Libya bids to host Afcon in 2031 or 2033",
     "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 5,
-    "gossip_label": "官方确认",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
     "key_players": [
-      "Emery",
-      "Villa"
+      "Libya",
+      "Afcon"
     ]
   },
   {
     "source": "BBC Sport",
-    "title": "Arsenal equal unwanted 63-year record as winless run goes on",
-    "url": "https://www.bbc.com/sport/football/articles/cmy0x20j9kq7o",
-    "category": "match_report",
-    "emoji_tag": "🔴",
-    "core_event": "来自 BBC Sport 的赛事报道。Arsenal equal unwanted 63-year record as winless run goes on",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
+    "title": "Eidur to Andri: The Gudjohnsen propelling Blackburn's promotion bid",
+    "url": "https://www.bbc.com/sport/football/articles/c98r73x74d00o",
+    "category": "transfer",
+    "emoji_tag": "⚽",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Eidur to Andri: The Gudjohnsen propelling Blackburn's promotion bid",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
     "key_players": [
-      "Arsenal"
+      "Eidur",
+      "Andri",
+      "The Gudjohnsen",
+      "Blackburn"
     ]
   },
   {
     "source": "BBC Sport",
-    "title": "Bristol City sack Skubala after Derby defeat",
-    "url": "https://www.bbc.com/sport/football/articles/cwj0l5rlpe80o",
+    "title": "Brighton let two-goal lead slip in Monaco draw",
+    "url": "https://www.bbc.com/sport/football/live/cqrkg8pd0zkrt",
     "category": "match_report",
     "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。Bristol City sack Skubala after Derby defeat",
+    "core_event": "来自 BBC Sport 的赛事报道。Brighton let two-goal lead slip in Monaco draw",
+    "tactical_financial_impact": "平局结果对积分榜的影响需结合其他竞争对手的战绩综合判断。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Brighton",
+      "Monaco"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Martin hopes Chaplin goal marks his Leicester arrival",
+    "url": "https://www.bbc.com/sport/football/articles/cmy0e6z43zddo",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 BBC Sport 的赛事报道。Martin hopes Chaplin goal marks his Leicester arrival",
     "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Bristol City",
-      "Skubala",
-      "Derby"
+      "Martin",
+      "Chaplin",
+      "Leicester"
     ]
   },
   {
@@ -75,154 +154,91 @@
   },
   {
     "source": "BBC Sport",
-    "title": "Burnley snatch dramatic equaliser at Southampton",
-    "url": "https://www.bbc.com/sport/football/live/cqn701m12l7mt",
+    "title": "Palace's winless run continues with Jagiellonia draw",
+    "url": "https://www.bbc.com/sport/football/live/cq5y1je5v4ert",
     "category": "match_report",
     "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。Burnley snatch dramatic equaliser at Southampton",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "core_event": "来自 BBC Sport 的赛事报道。Palace's winless run continues with Jagiellonia draw",
+    "tactical_financial_impact": "平局结果对积分榜的影响需结合其他竞争对手的战绩综合判断。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Burnley",
-      "Southampton"
+      "Palace",
+      "Jagiellonia"
     ]
   },
   {
     "source": "BBC Sport",
-    "title": "'Understated' Bannan set for 500th Sheff Wed game",
-    "url": "https://www.bbc.com/sport/football/articles/c5zjr2z979vyo",
-    "category": "injury",
+    "title": "Hogh ends 17-game drought with winner as Celtic hit back to beat Omonia",
+    "url": "https://www.bbc.com/sport/football/live/c9p83rpmn50et",
+    "category": "match_report",
     "emoji_tag": "⚽",
-    "core_event": "BBC Sport 报道了这一伤病 / 停赛动态。'Understated' Bannan set for 500th Sheff Wed game",
-    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Understated",
-      "Bannan",
-      "Sheff Wed"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Madrid put four past Arsenal in Champions League thriller",
-    "url": "https://www.bbc.com/sport/football/live/cw808jljdgp2t",
-    "category": "match_report",
-    "emoji_tag": "🔴",
-    "core_event": "来自 BBC Sport 的赛事报道。Madrid put four past Arsenal in Champions League thriller",
+    "core_event": "来自 BBC Sport 的赛事报道。Hogh ends 17-game drought with winner as Celtic hit back to beat Omonia",
     "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Madrid",
-      "Arsenal",
-      "Champions League"
+      "Hogh",
+      "Celtic",
+      "Omonia"
     ]
   },
   {
     "source": "BBC Sport",
-    "title": "Porto score two late goals to stun Liverpool",
-    "url": "https://www.bbc.com/sport/football/live/crd91gngjeqnt",
+    "title": "Why are English sides struggling? And can Real Madrid go all the way? Audio, 54 minutes Why are English sides struggling? And can Real Madrid go all the way?",
+    "url": "https://www.bbc.com/sounds/play/p0psmmgc",
     "category": "match_report",
-    "emoji_tag": "🔴",
-    "core_event": "来自 BBC Sport 的赛事报道。Porto score two late goals to stun Liverpool",
+    "emoji_tag": "⚪",
+    "core_event": "来自 BBC Sport 的赛事报道。Why are English sides struggling? And can Real Madrid go all the way? Audio, 54 minutes Why are English sides struggling? And can Real Madrid go all the way?",
     "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Porto",
-      "Liverpool"
+      "English",
+      "Real Madrid",
+      "Audio"
     ]
   },
   {
     "source": "BBC Sport",
-    "title": "'Built for her' - Brighton unveil updated women's stadium plans",
-    "url": "https://www.bbc.com/sport/football/articles/cwz0k2442pdro",
+    "title": "The part-timers who won three Wembley finals in a row",
+    "url": "https://www.bbc.com/sport/football/articles/c6y4z21xelk4o",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 BBC Sport 的赛事报道。The part-timers who won three Wembley finals in a row",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Wembley"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Arsenal had more than 20 players on shortlist to capitalise on title win",
+    "url": "https://www.bbc.com/sport/football/articles/cz7z09v9pp1o",
+    "category": "match_report",
+    "emoji_tag": "🔴",
+    "core_event": "来自 BBC Sport 的赛事报道。Arsenal had more than 20 players on shortlist to capitalise on title win",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Arsenal"
+    ]
+  },
+  {
+    "source": "The Guardian",
+    "title": "Aston Villa Emery delivers major boost by signing new contract to 2031",
+    "url": "https://www.theguardian.com/football/2026/dec/10/unai-emery-hands-aston-villa-major-boost-by-signing-new-contract-to-2031",
     "category": "transfer",
-    "emoji_tag": "⚽",
-    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。'Built for her' - Brighton unveil updated women's stadium plans",
+    "emoji_tag": "🟣",
+    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。Aston Villa Emery delivers major boost by signing new contract to 2031",
     "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
     "gossip_rating": 2,
     "gossip_label": "野史流言",
     "key_players": [
-      "Built",
-      "Brighton"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Who is close to a yellow-card suspension in Champions League?",
-    "url": "https://www.bbc.com/sport/football/articles/c54g1vpypgw3o",
-    "category": "injury",
-    "emoji_tag": "⚽",
-    "core_event": "BBC Sport 报道了这一伤病 / 停赛动态。Who is close to a yellow-card suspension in Champions League?",
-    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Champions League"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
-    "url": "https://www.bbc.com/sport/football/articles/cmd71pzd7x1yo",
-    "category": "match_report",
-    "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。England, Spain and Kaka - what to expect from Women's World Cup draw",
-    "tactical_financial_impact": "平局结果对积分榜的影响需结合其他竞争对手的战绩综合判断。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "England",
-      "Spain",
-      "Kaka",
-      "Women"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "PSV snatch draw against Atletico Madrid",
-    "url": "https://www.bbc.com/sport/football/live/cxvg2vlv0rpgt",
-    "category": "match_report",
-    "emoji_tag": "🔴",
-    "core_event": "来自 BBC Sport 的赛事报道。PSV snatch draw against Atletico Madrid",
-    "tactical_financial_impact": "平局结果对积分榜的影响需结合其他竞争对手的战绩综合判断。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Atletico Madrid"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
-    "url": "https://www.bbc.com/sport/football/articles/ckz6q276lz3eo",
-    "category": "match_report",
-    "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。The 'Scottish Messi' on verge of leading team to MLS Cup final",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Scottish Messi"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Beier scores last-gasp winner as Dortmund beat Inter",
-    "url": "https://www.bbc.com/sport/football/live/cw5y16m62pmgt",
-    "category": "match_report",
-    "emoji_tag": "🔵",
-    "core_event": "来自 BBC Sport 的赛事报道。Beier scores last-gasp winner as Dortmund beat Inter",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Beier",
-      "Dortmund",
-      "Inter"
+      "Aston Villa Emery"
     ]
   },
   {
@@ -241,16 +257,32 @@
   },
   {
     "source": "The Guardian",
-    "title": "Matildas Kerr’s stats are consistent, so why does it feel her star power is fading?",
-    "url": "https://www.theguardian.com/football/blog/2026/dec/08/sam-kerrs-stats-are-consistent-so-why-does-it-feel-like-her-star-power-is-fading",
-    "category": "transfer",
+    "title": "Live Women’s World Cup draw, Premier League latest and more: football news – live",
+    "url": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-draw-premier-league-latest-and-more-football-news-live",
+    "category": "match_report",
     "emoji_tag": "⚽",
-    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。Matildas Kerr’s stats are consistent, so why does it feel her star power is fading?",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 2,
-    "gossip_label": "野史流言",
+    "core_event": "来自 The Guardian 的赛事报道。Live Women’s World Cup draw, Premier League latest and more: football news – live",
+    "tactical_financial_impact": "平局结果对积分榜的影响需结合其他竞争对手的战绩综合判断。",
+    "gossip_rating": null,
+    "gossip_label": null,
     "key_players": [
-      "Matildas Kerr"
+      "Live Women",
+      "World Cup",
+      "Premier League"
+    ]
+  },
+  {
+    "source": "The Guardian",
+    "title": "double quotation mark Growing rage with soccer’s technocrats allows the real disruptors off the hook",
+    "url": "https://www.theguardian.com/football/2026/dec/11/growing-rage-with-soccers-technocrats-allows-the-real-disruptors-off-the-hook",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 The Guardian 的赛事报道。double quotation mark Growing rage with soccer’s technocrats allows the real disruptors off the hook",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Growing"
     ]
   },
   {
@@ -271,89 +303,16 @@
   },
   {
     "source": "The Guardian",
-    "title": "Unai Emery hands Aston Villa major boost by signing new contract to 2031",
-    "url": "https://www.theguardian.com/football/2026/dec/10/unai-emery-hands-aston-villa-major-boost-by-signing-new-contract-to-2031",
-    "category": "transfer",
-    "emoji_tag": "🟣",
-    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。Unai Emery hands Aston Villa major boost by signing new contract to 2031",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 2,
-    "gossip_label": "野史流言",
-    "key_players": [
-      "Unai Emery",
-      "Aston Villa"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "Bristol City sack Michael Skubala after six defeats in seven Championship games",
-    "url": "https://www.theguardian.com/football/2026/dec/09/championship-roundup-derby-bristol-city-southampton-burnley",
+    "title": "A saviour shall score: The Stephen Collins cartoon",
+    "url": "https://www.theguardian.com/lifeandstyle/picture/2026/dec/11/a-saviour-shall-score-the-stephen-collins-cartoon",
     "category": "match_report",
     "emoji_tag": "⚽",
-    "core_event": "来自 The Guardian 的赛事报道。Bristol City sack Michael Skubala after six defeats in seven Championship games",
+    "core_event": "来自 The Guardian 的赛事报道。A saviour shall score: The Stephen Collins cartoon",
     "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Bristol City",
-      "Michael Skubala",
-      "Championship"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "The first time I was told to take off my headscarf, I saw how people feel about Muslim women",
-    "url": "https://www.theguardian.com/news/2026/dec/10/the-first-time-i-was-told-to-take-off-my-headscarf-i-saw-how-people-feel-about-muslim-women",
-    "category": "transfer",
-    "emoji_tag": "⚽",
-    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。The first time I was told to take off my headscarf, I saw how people feel about Muslim women",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 2,
-    "gossip_label": "野史流言",
-    "key_players": [
-      "Muslim"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "You be the judge: should my husband stop playing the system to save money?",
-    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/10/you-be-the-judge-should-my-husband-stop-playing-the-system-to-save-money",
-    "category": "injury",
-    "emoji_tag": "⚽",
-    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。You be the judge: should my husband stop playing the system to save money?",
-    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": []
-  },
-  {
-    "source": "The Guardian",
-    "title": "Trump administration removes American Bar Association as official accreditor of law schools",
-    "url": "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor",
-    "category": "transfer",
-    "emoji_tag": "⚽",
-    "core_event": "【官方】The Guardian 报道此次转会已正式完成。Trump administration removes American Bar Association as official accreditor of law schools",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 5,
-    "gossip_label": "官方确认",
-    "key_players": [
-      "Trump",
-      "American Bar Association"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "Why the debate over a subway killing misses the point - Stateside with Kai and Carter",
-    "url": "https://www.theguardian.com/us-news/video/2026/dec/10/nyc-subway-killing-jacky-liang-podcast",
-    "category": "injury",
-    "emoji_tag": "⚽",
-    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。Why the debate over a subway killing misses the point - Stateside with Kai and Carter",
-    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Stateside",
-      "Carter"
+      "The Stephen Collins"
     ]
   }
 ]
