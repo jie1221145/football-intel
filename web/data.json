@@ -1,283 +1,235 @@
 [
   {
     "source": "BBC Sport",
-    "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
-    "url": "https://www.bbc.com/sport/football/articles/cr5y1yz7g0k3o",
-    "category": "match_report",
+    "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+    "url": "https://www.bbc.com/sport/football/articles/c65yylgk5jn7o",
+    "category": "transfer",
     "emoji_tag": "🔴",
-    "core_event": "来自 BBC Sport 的赛事报道。Two-goal Gakpo offers Liverpool timely reminder of quality",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Arsenal eye winger Nusa as Arteta bids to boost attack",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
     "key_players": [
-      "Gakpo",
-      "Liverpool"
+      "Arsenal",
+      "Nusa",
+      "Arteta"
     ]
   },
   {
     "source": "BBC Sport",
-    "title": "Spurs crying out for a goalscorer - and a penalty",
-    "url": "https://www.bbc.com/sport/football/articles/c98r7r2m84n4o",
-    "category": "match_report",
+    "title": "Mbappe & Bellingham on target as Real Madrid beat Deportivo",
+    "url": "https://www.bbc.com/sport/football/live/crx2035y84l2t",
+    "category": "transfer",
     "emoji_tag": "⚪",
-    "core_event": "来自 BBC Sport 的赛事报道。Spurs crying out for a goalscorer - and a penalty",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Mbappe & Bellingham on target as Real Madrid beat Deportivo",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
     "key_players": [
-      "Spurs"
+      "Mbappe",
+      "Bellingham",
+      "Real Madrid",
+      "Deportivo"
     ]
   },
   {
     "source": "BBC Sport",
-    "title": "Raphinha double as 10-man Barcelona beat Real Sociedad",
-    "url": "https://www.bbc.com/sport/football/live/cjx2rzrz326et",
+    "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
+    "url": "https://www.bbc.com/sport/football/articles/c62eedw4x7r8o",
+    "category": "transfer",
+    "emoji_tag": "⚽",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Top at Christmas - are McInnes' Rangers finally the real deal?",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
+    "key_players": [
+      "Christmas",
+      "Rangers"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Bayern confident of Ngumoha deal - Monday's gossip",
+    "url": "https://www.bbc.com/sport/football/articles/cm366new5y0jo",
+    "category": "transfer",
+    "emoji_tag": "🔴",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Bayern confident of Ngumoha deal - Monday's gossip",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
+    "key_players": [
+      "Bayern",
+      "Ngumoha",
+      "Monday"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
+    "url": "https://www.bbc.com/sport/football/articles/c9m22nxnnl0eo",
+    "category": "match_report",
+    "emoji_tag": "🚑",
+    "core_event": "来自 BBC Sport 的赛事报道。Another collapse and a worrying injury - Palace rue latest costly finale",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Another",
+      "Palace"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "State of play as European football enters winter break",
+    "url": "https://www.bbc.com/sport/football/articles/c6800ekrn2j1o",
     "category": "match_report",
     "emoji_tag": "🔵",
-    "core_event": "来自 BBC Sport 的赛事报道。Raphinha double as 10-man Barcelona beat Real Sociedad",
+    "core_event": "来自 BBC Sport 的赛事报道。State of play as European football enters winter break",
     "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Raphinha",
-      "Barcelona",
-      "Real Sociedad"
+      "State",
+      "European"
     ]
   },
   {
     "source": "BBC Sport",
-    "title": "Haaland scores twice as Man City beat Hull to cut Arsenal's lead",
-    "url": "https://www.bbc.com/sport/football/live/crjeq8q85j5jt",
+    "title": "Mead on target as Man City return to winning ways",
+    "url": "https://www.bbc.com/sport/football/live/cm98xz95ge0wt",
+    "category": "transfer",
+    "emoji_tag": "🩵",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Mead on target as Man City return to winning ways",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
+    "key_players": [
+      "Mead",
+      "Man City"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Charlton score two own goals in defeat by Arsenal",
+    "url": "https://www.bbc.com/sport/football/live/cj20qvgxlz34t",
     "category": "match_report",
     "emoji_tag": "🔴",
-    "core_event": "来自 BBC Sport 的赛事报道。Haaland scores twice as Man City beat Hull to cut Arsenal's lead",
+    "core_event": "来自 BBC Sport 的赛事报道。Charlton score two own goals in defeat by Arsenal",
     "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Haaland",
-      "Man City",
-      "Hull",
+      "Charlton",
       "Arsenal"
     ]
   },
   {
     "source": "BBC Sport",
-    "title": "'Best referees in the galaxy' - Arbeloa fumes after loss",
-    "url": "https://www.bbc.com/sport/football/articles/cvde1epdw0jzo",
-    "category": "match_report",
+    "title": "Rangers dismantle Hearts to return to Scottish Premiership summit",
+    "url": "https://www.bbc.com/sport/football/live/cr930zwgj5ext",
+    "category": "injury",
     "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。'Best referees in the galaxy' - Arbeloa fumes after loss",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "core_event": "BBC Sport 报道了这一伤病 / 停赛动态。Rangers dismantle Hearts to return to Scottish Premiership summit",
+    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Best",
-      "Arbeloa"
+      "Rangers",
+      "Hearts",
+      "Scottish Premiership"
     ]
   },
   {
     "source": "BBC Sport",
-    "title": "Earps saves penalty as London City win at Aston Villa",
-    "url": "https://www.bbc.com/sport/football/live/c6jrexexwee8t",
-    "category": "match_report",
-    "emoji_tag": "🟣",
-    "core_event": "来自 BBC Sport 的赛事报道。Earps saves penalty as London City win at Aston Villa",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Earps",
-      "London City",
-      "Aston Villa"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Clement celebrates Norwich win on call with team",
-    "url": "https://www.bbc.com/sport/football/articles/cm9d7d30304no",
-    "category": "match_report",
-    "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。Clement celebrates Norwich win on call with team",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Clement",
-      "Norwich"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Sakamoto scores late to earn Coventry point at Bournemouth",
-    "url": "https://www.bbc.com/sport/football/live/ckg5r9r9jl3rt",
-    "category": "match_report",
-    "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。Sakamoto scores late to earn Coventry point at Bournemouth",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Sakamoto",
-      "Coventry",
-      "Bournemouth"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Middlesbrough top for Christmas as Conway goal beats Pompey",
-    "url": "https://www.bbc.com/sport/football/live/cjr4gvgvywlqt",
-    "category": "match_report",
-    "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。Middlesbrough top for Christmas as Conway goal beats Pompey",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Middlesbrough",
-      "Christmas",
-      "Conway",
-      "Pompey"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Dortmund loss leaves Leverkusen top going into 2027",
-    "url": "https://www.bbc.com/sport/football/live/c3j4rjrj7qqxt",
-    "category": "match_report",
-    "emoji_tag": "🟡",
-    "core_event": "来自 BBC Sport 的赛事报道。Dortmund loss leaves Leverkusen top going into 2027",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Dortmund",
-      "Leverkusen"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Calvert-Lewin scores twice as Leeds beat 10-man Fulham",
-    "url": "https://www.bbc.com/sport/football/live/cm4gn5n5130pt",
-    "category": "match_report",
-    "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。Calvert-Lewin scores twice as Leeds beat 10-man Fulham",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Calvert",
-      "Lewin",
-      "Leeds",
-      "Fulham"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Chelsea win at Brighton to stay unbeaten into winter break",
-    "url": "https://www.bbc.com/sport/football/live/cm894j4jz98vt",
-    "category": "match_report",
-    "emoji_tag": "🔵",
-    "core_event": "来自 BBC Sport 的赛事报道。Chelsea win at Brighton to stay unbeaten into winter break",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Chelsea",
-      "Brighton"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Do Celtic face goalkeeping conundrum for critical spell?",
-    "url": "https://www.bbc.com/sport/football/articles/cm2d96wnp87zo",
-    "category": "match_report",
-    "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。Do Celtic face goalkeeping conundrum for critical spell?",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Do Celtic"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Newcastle score four against 10-man Brentford",
-    "url": "https://www.bbc.com/sport/football/live/c6174j4jk12jt",
-    "category": "match_report",
-    "emoji_tag": "⚫",
-    "core_event": "来自 BBC Sport 的赛事报道。Newcastle score four against 10-man Brentford",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Newcastle",
-      "Brentford"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "West Ham beat error-strewn Birmingham at St Andrew's",
-    "url": "https://www.bbc.com/sport/football/live/ck9d7w7wzy7et",
-    "category": "match_report",
-    "emoji_tag": "⚒️",
-    "core_event": "来自 BBC Sport 的赛事报道。West Ham beat error-strewn Birmingham at St Andrew's",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "West Ham",
-      "Birmingham",
-      "St Andrew"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "Match report Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
-    "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
+    "title": "Tottenham beat Man Utd to boost European hopes",
+    "url": "https://www.bbc.com/sport/football/live/cxr5gyzdlz4vt",
     "category": "match_report",
     "emoji_tag": "🔴",
-    "core_event": "来自 The Guardian 的赛事报道。Match report Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
+    "core_event": "来自 BBC Sport 的赛事报道。Tottenham beat Man Utd to boost European hopes",
     "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Match",
-      "Gakpo",
       "Tottenham",
+      "Man Utd",
+      "European"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Rangers stay top of SWPL despite draw with Hibs",
+    "url": "https://www.bbc.com/sport/football/live/cm9q881l88ddt",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 BBC Sport 的赛事报道。Rangers stay top of SWPL despite draw with Hibs",
+    "tactical_financial_impact": "平局结果对积分榜的影响需结合其他竞争对手的战绩综合判断。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Rangers",
+      "Hibs"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Duran strikes again as Celtic earn three-goal win at meek Aberdeen",
+    "url": "https://www.bbc.com/sport/football/live/cmn4ke1jg9elt",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 BBC Sport 的赛事报道。Duran strikes again as Celtic earn three-goal win at meek Aberdeen",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Duran",
+      "Celtic",
+      "Aberdeen"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Effa Effa scores stunner as Birmingham end losing streak",
+    "url": "https://www.bbc.com/sport/football/live/c893rzn4wxkzt",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 BBC Sport 的赛事报道。Effa Effa scores stunner as Birmingham end losing streak",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Effa Effa",
+      "Birmingham"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Delap strikes as Forest survive late scare to beat Everton",
+    "url": "https://www.bbc.com/sport/football/live/cmkg5k9r31grt",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 BBC Sport 的赛事报道。Delap strikes as Forest survive late scare to beat Everton",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Delap",
+      "Forest",
+      "Everton"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Palace drop into bottom two despite Liverpool draw",
+    "url": "https://www.bbc.com/sport/football/live/c5kg7lde8zv9t",
+    "category": "match_report",
+    "emoji_tag": "🔴",
+    "core_event": "来自 BBC Sport 的赛事报道。Palace drop into bottom two despite Liverpool draw",
+    "tactical_financial_impact": "平局结果对积分榜的影响需结合其他竞争对手的战绩综合判断。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Palace",
       "Liverpool"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "Premier League Top scorers 2026-27: who is leading race for the golden boot?",
-    "url": "https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot",
-    "category": "match_report",
-    "emoji_tag": "⚽",
-    "core_event": "来自 The Guardian 的赛事报道。Premier League Top scorers 2026-27: who is leading race for the golden boot?",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Premier League Top"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "Championship roundup Boro top at Christmas, Burnley hold Stoke, nine-man Norwich beat Wolves",
-    "url": "https://www.theguardian.com/football/2026/dec/19/championship-roundup-birmingham-west-ham-middlesbrough-wolves-stoke",
-    "category": "match_report",
-    "emoji_tag": "⚽",
-    "core_event": "来自 The Guardian 的赛事报道。Championship roundup Boro top at Christmas, Burnley hold Stoke, nine-man Norwich beat Wolves",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Championship",
-      "Boro",
-      "Christmas",
-      "Burnley"
     ]
   },
   {
@@ -297,98 +249,49 @@
   },
   {
     "source": "The Guardian",
-    "title": "Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
-    "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
+    "title": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
+    "url": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
     "category": "match_report",
-    "emoji_tag": "🔴",
-    "core_event": "来自 The Guardian 的赛事报道。Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "emoji_tag": "⚪",
+    "core_event": "来自 The Guardian 的赛事报道。European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
+    "tactical_financial_impact": "平局结果对积分榜的影响需结合其他竞争对手的战绩综合判断。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Unhappy De Zerbi",
-      "Spurs",
-      "Liverpool"
+      "European",
+      "Mbappé",
+      "Real Madrid",
+      "Napoli"
     ]
   },
   {
     "source": "The Guardian",
-    "title": "double quotation mark Pizza-throwing rivalry has gone cold but Arsenal’s revival offers Pochettino a blueprint",
-    "url": "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino",
-    "category": "match_report",
-    "emoji_tag": "🔴",
-    "core_event": "来自 The Guardian 的赛事报道。double quotation mark Pizza-throwing rivalry has gone cold but Arsenal’s revival offers Pochettino a blueprint",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Pizza",
-      "Arsenal",
-      "Pochettino"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "Haaland double seals Manchester City win against Hull despite Donnarumma howler",
-    "url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
-    "category": "match_report",
-    "emoji_tag": "🩵",
-    "core_event": "来自 The Guardian 的赛事报道。Haaland double seals Manchester City win against Hull despite Donnarumma howler",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Haaland",
-      "Manchester City",
-      "Hull",
-      "Donnarumma"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
-    "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
+    "title": "Sunderland snatch last-gasp draw as Palace edge off bottom despite squandering lead",
+    "url": "https://www.theguardian.com/football/2026/dec/20/sunderland-crystal-palace-premier-league-match-report",
     "category": "match_report",
     "emoji_tag": "⚽",
-    "core_event": "来自 The Guardian 的赛事报道。Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "core_event": "来自 The Guardian 的赛事报道。Sunderland snatch last-gasp draw as Palace edge off bottom despite squandering lead",
+    "tactical_financial_impact": "平局结果对积分榜的影响需结合其他竞争对手的战绩综合判断。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Calvert",
-      "Lewin",
-      "Leeds",
-      "Fulham"
+      "Sunderland",
+      "Palace"
     ]
   },
   {
     "source": "The Guardian",
-    "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
-    "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
-    "category": "transfer",
-    "emoji_tag": "⚽",
-    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 2,
-    "gossip_label": "野史流言",
-    "key_players": [
-      "Black"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
-    "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+    "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+    "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
     "category": "injury",
     "emoji_tag": "⚽",
-    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
     "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Twenty",
-      "Tel Aviv",
-      "Israeli"
+      "Canada",
+      "Florida"
     ]
   }
 ]
