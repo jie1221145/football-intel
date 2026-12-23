@@ -1,6 +1,115 @@
 [
   {
     "source": "BBC Sport",
+    "title": "Man Utd consider move for England striker Toney",
+    "url": "https://www.bbc.com/sport/football/articles/cmx2240r5p43o",
+    "category": "transfer",
+    "emoji_tag": "🔴",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Man Utd consider move for England striker Toney",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
+    "key_players": [
+      "Man Utd",
+      "England",
+      "Toney"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+    "url": "https://www.bbc.com/sport/football/articles/cq1md4r181pvo",
+    "category": "match_report",
+    "emoji_tag": "🔵",
+    "core_event": "来自 BBC Sport 的赛事报道。It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "World Cup",
+      "Qatar",
+      "Saudi Arabia"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Six members of Maradona's medical team guilty of contributing to his death",
+    "url": "https://www.bbc.com/news/articles/cq9vvpgzyl84o",
+    "category": "transfer",
+    "emoji_tag": "⚽",
+    "core_event": "据 BBC Sport，双方谈判进入最终阶段，签约进展顺利。Six members of Maradona's medical team guilty of contributing to his death",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 4,
+    "gossip_label": "接近官宣",
+    "key_players": [
+      "Maradona"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Sunderland want Amad return - Wednesday's gossip",
+    "url": "https://www.bbc.com/sport/football/articles/cmkgg9l83w00o",
+    "category": "injury",
+    "emoji_tag": "⚽",
+    "core_event": "BBC Sport 报道了这一伤病 / 停赛动态。Sunderland want Amad return - Wednesday's gossip",
+    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Sunderland",
+      "Amad",
+      "Wednesday"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Southampton fined £80K over 'inflammatory' behaviour in Boro match",
+    "url": "https://www.bbc.com/sport/football/articles/cmx22lxg55ldo",
+    "category": "transfer",
+    "emoji_tag": "⚽",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Southampton fined £80K over 'inflammatory' behaviour in Boro match",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
+    "key_players": [
+      "Southampton",
+      "Boro"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Man Utd target Watkins has 'no interest' in Premier League return",
+    "url": "https://www.bbc.com/sport/football/articles/cmdxxr2yzkj9o",
+    "category": "transfer",
+    "emoji_tag": "🔴",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Man Utd target Watkins has 'no interest' in Premier League return",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
+    "key_players": [
+      "Man Utd",
+      "Watkins",
+      "Premier League"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Richarlison agrees to join Trabzonspor from Tottenham",
+    "url": "https://www.bbc.com/sport/football/articles/cmdxx6kdr9p7o",
+    "category": "transfer",
+    "emoji_tag": "⚪",
+    "core_event": "据 BBC Sport，双方谈判进入最终阶段，签约进展顺利。Richarlison agrees to join Trabzonspor from Tottenham",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 4,
+    "gossip_label": "接近官宣",
+    "key_players": [
+      "Richarlison",
+      "Trabzonspor",
+      "Tottenham"
+    ]
+  },
+  {
+    "source": "BBC Sport",
     "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
     "url": "https://www.bbc.com/sport/football/articles/ck0jjpj3d238o",
     "category": "transfer",
@@ -14,6 +123,50 @@
       "Estevao",
       "Villa",
       "Brazilian"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Blackburn post loss of £15.8m despite player sales",
+    "url": "https://www.bbc.com/sport/football/articles/cr9ddygepjnlo",
+    "category": "transfer",
+    "emoji_tag": "⚽",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Blackburn post loss of £15.8m despite player sales",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
+    "key_players": [
+      "Blackburn"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Imps lost £1.9m in League One title-winning season",
+    "url": "https://www.bbc.com/sport/football/articles/cmd9982k58nwo",
+    "category": "transfer",
+    "emoji_tag": "⚽",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Imps lost £1.9m in League One title-winning season",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
+    "key_players": [
+      "Imps",
+      "League One"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Neymar extends contract with Santos",
+    "url": "https://www.bbc.com/sport/football/articles/c3vggw4rvwz7o",
+    "category": "transfer",
+    "emoji_tag": "⚽",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Neymar extends contract with Santos",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
+    "key_players": [
+      "Neymar",
+      "Santos"
     ]
   },
   {
@@ -34,22 +187,6 @@
   },
   {
     "source": "BBC Sport",
-    "title": "Alysson inspires 10-man Aston Villa to superb win at Chelsea",
-    "url": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt",
-    "category": "match_report",
-    "emoji_tag": "🔵",
-    "core_event": "来自 BBC Sport 的赛事报道。Alysson inspires 10-man Aston Villa to superb win at Chelsea",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Alysson",
-      "Aston Villa",
-      "Chelsea"
-    ]
-  },
-  {
-    "source": "BBC Sport",
     "title": "Burnley under transfer embargo for late accounts",
     "url": "https://www.bbc.com/sport/football/articles/c9m22n6kzz5do",
     "category": "transfer",
@@ -60,38 +197,6 @@
     "gossip_label": "野史流言",
     "key_players": [
       "Burnley"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Tottenham agree to sell Richarlison to Trabzonspor",
-    "url": "https://www.bbc.com/sport/football/articles/cmdxx6kdr9p7o",
-    "category": "transfer",
-    "emoji_tag": "⚪",
-    "core_event": "据 BBC Sport，双方谈判进入最终阶段，签约进展顺利。Tottenham agree to sell Richarlison to Trabzonspor",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 4,
-    "gossip_label": "接近官宣",
-    "key_players": [
-      "Tottenham",
-      "Richarlison",
-      "Trabzonspor"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "MNC: O'Neil sacked & are Man United actually improving? Audio, 66 minutes MNC: O'Neil sacked & are Man United actually improving?",
-    "url": "https://www.bbc.com/sounds/play/p0pvhhhd",
-    "category": "match_report",
-    "emoji_tag": "🔴",
-    "core_event": "来自 BBC Sport 的赛事报道。MNC: O'Neil sacked & are Man United actually improving? Audio, 66 minutes MNC: O'Neil sacked & are Man United actually improving?",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Neil",
-      "Man United",
-      "Audio"
     ]
   },
   {
@@ -111,23 +216,6 @@
   },
   {
     "source": "BBC Sport",
-    "title": "Chelsea top the tree, half-term reports & why Arsenal chose Cushing. Audio, 63 minutes Chelsea top the tree, half-term reports & why Arsenal chose Cushing",
-    "url": "https://www.bbc.com/sounds/play/p0pvh2t7",
-    "category": "match_report",
-    "emoji_tag": "🔴",
-    "core_event": "来自 BBC Sport 的赛事报道。Chelsea top the tree, half-term reports & why Arsenal chose Cushing. Audio, 63 minutes Chelsea top the tree, half-term reports & why Arsenal chose Cushing",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Chelsea",
-      "Arsenal",
-      "Cushing",
-      "Audio"
-    ]
-  },
-  {
-    "source": "BBC Sport",
     "title": "Swansea agree fee for winger Ronald's Mexico move",
     "url": "https://www.bbc.com/sport/football/articles/c6wyyjvw18lyo",
     "category": "transfer",
@@ -143,145 +231,19 @@
     ]
   },
   {
-    "source": "BBC Sport",
-    "title": "Winning bears & Donkey Derbies - how Burton warmed up for Blackpool win",
-    "url": "https://www.bbc.com/sport/football/articles/c62004qqv5z8o",
+    "source": "The Guardian",
+    "title": "Moving the Goalposts Ten years of Season: ‘Our mission is to counter the male, pale and stale of modern football culture’",
+    "url": "https://www.theguardian.com/football/2026/dec/22/ten-years-of-season-countering-male-pale-and-stale-of-modern-football-culture",
     "category": "match_report",
     "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。Winning bears & Donkey Derbies - how Burton warmed up for Blackpool win",
+    "core_event": "来自 The Guardian 的赛事报道。Moving the Goalposts Ten years of Season: ‘Our mission is to counter the male, pale and stale of modern football culture’",
     "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Winning",
-      "Donkey Derbies",
-      "Burton",
-      "Blackpool"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "State of play as European football enters winter break",
-    "url": "https://www.bbc.com/sport/football/articles/c6800ekrn2j1o",
-    "category": "match_report",
-    "emoji_tag": "🔵",
-    "core_event": "来自 BBC Sport 的赛事报道。State of play as European football enters winter break",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "State",
-      "European"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Mbappe & Bellingham on target as Real Madrid beat Deportivo",
-    "url": "https://www.bbc.com/sport/football/live/crx2035y84l2t",
-    "category": "transfer",
-    "emoji_tag": "⚪",
-    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Mbappe & Bellingham on target as Real Madrid beat Deportivo",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 2,
-    "gossip_label": "野史流言",
-    "key_players": [
-      "Mbappe",
-      "Bellingham",
-      "Real Madrid",
-      "Deportivo"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
-    "url": "https://www.bbc.com/sport/football/articles/c65yylgk5jn7o",
-    "category": "transfer",
-    "emoji_tag": "🔴",
-    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Arsenal eye winger Nusa as Arteta bids to boost attack",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 2,
-    "gossip_label": "野史流言",
-    "key_players": [
-      "Arsenal",
-      "Nusa",
-      "Arteta"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
-    "url": "https://www.bbc.com/sport/football/articles/c9m22nxnnl0eo",
-    "category": "match_report",
-    "emoji_tag": "🚑",
-    "core_event": "来自 BBC Sport 的赛事报道。Another collapse and a worrying injury - Palace rue latest costly finale",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Another",
-      "Palace"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Mead on target as Man City return to winning ways",
-    "url": "https://www.bbc.com/sport/football/live/cm98xz95ge0wt",
-    "category": "transfer",
-    "emoji_tag": "🩵",
-    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Mead on target as Man City return to winning ways",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 2,
-    "gossip_label": "野史流言",
-    "key_players": [
-      "Mead",
-      "Man City"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "‘A soft situation’ Alonso unhappy with Chelsea defending in loss to 10-man Villa",
-    "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction",
-    "category": "match_report",
-    "emoji_tag": "🔵",
-    "core_event": "来自 The Guardian 的赛事报道。‘A soft situation’ Alonso unhappy with Chelsea defending in loss to 10-man Villa",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Alonso",
-      "Chelsea",
-      "Villa"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "Transfer news Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
-    "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
-    "category": "transfer",
-    "emoji_tag": "⚪",
-    "core_event": "据 The Guardian，双方谈判进入最终阶段，签约进展顺利。Transfer news Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 4,
-    "gossip_label": "接近官宣",
-    "key_players": [
-      "Transfer",
-      "Tottenham",
-      "Trabzonspor",
-      "Richarlison"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "Top scorers Who is leading race for the Premier League's golden boot?",
-    "url": "https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot",
-    "category": "match_report",
-    "emoji_tag": "⚽",
-    "core_event": "来自 The Guardian 的赛事报道。Top scorers Who is leading race for the Premier League's golden boot?",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Premier League"
+      "Moving",
+      "Goalposts Ten",
+      "Season"
     ]
   },
   {
@@ -302,53 +264,6 @@
   },
   {
     "source": "The Guardian",
-    "title": "News Manchester City owners received £120m in taxpayer-funded property loans",
-    "url": "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans",
-    "category": "transfer",
-    "emoji_tag": "🩵",
-    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。News Manchester City owners received £120m in taxpayer-funded property loans",
-    "tactical_financial_impact": "租借操作灵活，不占永久薪资配额，是一种低风险补强策略。",
-    "gossip_rating": 2,
-    "gossip_label": "野史流言",
-    "key_players": [
-      "News Manchester City"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "Women's Super League Everton’s Kitagawa out of hospital after neck injury scare in WSL",
-    "url": "https://www.theguardian.com/football/2026/dec/20/everton-manchester-city-tottenham-united-arsenal-wsl",
-    "category": "injury",
-    "emoji_tag": "🚑",
-    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。Women's Super League Everton’s Kitagawa out of hospital after neck injury scare in WSL",
-    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Women",
-      "Super League Everton",
-      "Kitagawa"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "Women's Super League WSL talking points: Mead back among goals as Earps saves another penalty",
-    "url": "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps",
-    "category": "match_report",
-    "emoji_tag": "⚽",
-    "core_event": "来自 The Guardian 的赛事报道。Women's Super League WSL talking points: Mead back among goals as Earps saves another penalty",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Women",
-      "Super League",
-      "Mead",
-      "Earps"
-    ]
-  },
-  {
-    "source": "The Guardian",
     "title": "Chaos in the Box David Squires' book is available to buy",
     "url": "https://guardianbookshop.com/chaos-in-the-box-9781783352838/?utm_source=editoriallink&utm_medium=merch&utm_campaign=article",
     "category": "transfer",
@@ -364,114 +279,79 @@
   },
   {
     "source": "The Guardian",
-    "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
-    "url": "https://www.theguardian.com/football/2026/dec/21/gianni-infantino-sidelined-fifa-council-pledging-donald-trump-board-of-peace",
-    "category": "injury",
+    "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+    "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+    "category": "transfer",
     "emoji_tag": "⚽",
-    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
-    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
-    "gossip_rating": null,
-    "gossip_label": null,
+    "core_event": "据 The Guardian，双方谈判进入最终阶段，签约进展顺利。Six members of Diego Maradona’s medical team convicted over footballer’s death",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 4,
+    "gossip_label": "接近官宣",
     "key_players": [
-      "Gianni Infantino",
-      "Fifa",
-      "Trump",
-      "Board"
+      "Diego Maradona"
     ]
   },
   {
     "source": "The Guardian",
-    "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
-    "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+    "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+    "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
     "category": "transfer",
-    "emoji_tag": "🔴",
-    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+    "emoji_tag": "🔵",
+    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
     "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
     "gossip_rating": 2,
     "gossip_label": "野史流言",
     "key_players": [
-      "Ollie Watkins",
-      "Manchester United",
-      "Premier League"
+      "Sam Kerr",
+      "Chelsea",
+      "Gotham"
     ]
   },
   {
     "source": "The Guardian",
-    "title": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
-    "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction",
+    "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+    "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
     "category": "match_report",
-    "emoji_tag": "🔵",
-    "core_event": "来自 The Guardian 的赛事报道。‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
+    "emoji_tag": "⚽",
+    "core_event": "来自 The Guardian 的赛事报道。Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
     "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Alonso",
-      "Chelsea",
-      "Aston Villa"
+      "Clint Eastwood",
+      "American"
     ]
   },
   {
     "source": "The Guardian",
-    "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
-    "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
-    "category": "transfer",
-    "emoji_tag": "🔵",
-    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 2,
-    "gossip_label": "野史流言",
-    "key_players": [
-      "Chelsea",
-      "Sam Kerr",
-      "Gotham",
-      "January"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
-    "url": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
-    "category": "transfer",
-    "emoji_tag": "⚽",
-    "core_event": "【官方】The Guardian 报道此次转会已正式完成。Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 5,
-    "gossip_label": "官方确认",
-    "key_players": [
-      "Maga",
-      "Trump",
-      "Lauren Boebert",
-      "Congress"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "‘He betrayed and violated me,’ says Joanne Young, who was drugged and raped by her husband and strangers",
-    "url": "https://www.theguardian.com/uk-news/2026/dec/21/joanne-young-court-hearing-drugged-raped-by-husband-philip-young",
+    "title": "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt",
+    "url": "https://www.theguardian.com/world/2026/dec/23/ukraine-war-briefing-kyiv-strikes-russia-with-first-locally-made-ballistic-missile-imf-warns-of-mounting-debt",
     "category": "injury",
     "emoji_tag": "⚽",
-    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。‘He betrayed and violated me,’ says Joanne Young, who was drugged and raped by her husband and strangers",
+    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt",
     "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Joanne Young"
+      "Ukraine",
+      "Kyiv",
+      "Russia"
     ]
   },
   {
     "source": "The Guardian",
-    "title": "double quotation mark At the end of America’s 250th year, Trump doubts ‘all men are created equal’",
-    "url": "https://www.theguardian.com/commentisfree/2026/dec/21/trump-declaration-of-independence-history",
-    "category": "injury",
+    "title": "Lauren Boebert debuts Cameo account hours after resigning from Congress",
+    "url": "https://www.theguardian.com/us-news/2026/dec/22/lauren-boebert-cameo-congress",
+    "category": "transfer",
     "emoji_tag": "⚽",
-    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。double quotation mark At the end of America’s 250th year, Trump doubts ‘all men are created equal’",
-    "tactical_financial_impact": "球员伤势尚未明朗，主帅需在赛前做好两手准备，保持战术弹性。",
-    "gossip_rating": null,
-    "gossip_label": null,
+    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。Lauren Boebert debuts Cameo account hours after resigning from Congress",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
     "key_players": [
-      "America",
-      "Trump"
+      "Lauren Boebert",
+      "Cameo",
+      "Congress"
     ]
   }
 ]
