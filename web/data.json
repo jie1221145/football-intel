@@ -1,6 +1,68 @@
 [
   {
     "source": "BBC Sport",
+    "title": "Barry to remain with England as Ipswich move off",
+    "url": "https://www.bbc.com/sport/football/articles/c674480gm220o",
+    "category": "transfer",
+    "emoji_tag": "⚽",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Barry to remain with England as Ipswich move off",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
+    "key_players": [
+      "Barry",
+      "England",
+      "Ipswich"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+    "url": "https://www.bbc.com/sport/football/articles/c6pqr0xz1zzeo",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 BBC Sport 的赛事报道。Who will be football's winners and losers in 2027? BBC Sport predictions",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Sport"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+    "url": "https://www.bbc.com/sport/football/articles/cwd00g71kdk4o",
+    "category": "transfer",
+    "emoji_tag": "⚪",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
+    "key_players": [
+      "Four",
+      "Richarlison",
+      "Spurs"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "'Right place for me' - winger Gassama extends Rangers stay",
+    "url": "https://www.bbc.com/sport/football/articles/cm755l410g30o",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 BBC Sport 的赛事报道。'Right place for me' - winger Gassama extends Rangers stay",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Right",
+      "Gassama",
+      "Rangers"
+    ]
+  },
+  {
+    "source": "BBC Sport",
     "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
     "url": "https://www.bbc.com/sport/football/articles/cwdrrdlv1z56o",
     "category": "match_report",
@@ -13,20 +75,6 @@
       "Ronaldo",
       "Nassr",
       "Super Cup"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "The lost art of nicknames, and why Brazilians are dropping them",
-    "url": "https://www.bbc.com/sport/football/articles/ck987n03gqyvo",
-    "category": "match_report",
-    "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。The lost art of nicknames, and why Brazilians are dropping them",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Brazilians"
     ]
   },
   {
@@ -47,33 +95,31 @@
   },
   {
     "source": "BBC Sport",
-    "title": "Man Utd push for January Nunez deal - Thursday's gossip",
-    "url": "https://www.bbc.com/sport/football/articles/c6x22ywd0p9mo",
+    "title": "Sunderland's Brobbey suffers 'significant' injury setback",
+    "url": "https://www.bbc.com/sport/football/articles/cv5yy3ye4z0wo",
     "category": "transfer",
-    "emoji_tag": "🔴",
-    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Man Utd push for January Nunez deal - Thursday's gossip",
+    "emoji_tag": "🚑",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Sunderland's Brobbey suffers 'significant' injury setback",
     "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
     "gossip_rating": 2,
     "gossip_label": "野史流言",
     "key_players": [
-      "Man Utd",
-      "January Nunez",
-      "Thursday"
+      "Sunderland",
+      "Brobbey"
     ]
   },
   {
     "source": "BBC Sport",
-    "title": "Oxford given January transfer fee restriction",
-    "url": "https://www.bbc.com/sport/football/articles/cwzdd19mz66vo",
-    "category": "transfer",
-    "emoji_tag": "💰",
-    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Oxford given January transfer fee restriction",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 2,
-    "gossip_label": "野史流言",
+    "title": "The lost art of nicknames, and why Brazilians are dropping them",
+    "url": "https://www.bbc.com/sport/football/articles/ck987n03gqyvo",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 BBC Sport 的赛事报道。The lost art of nicknames, and why Brazilians are dropping them",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
     "key_players": [
-      "Oxford",
-      "January"
+      "Brazilians"
     ]
   },
   {
@@ -89,67 +135,6 @@
     "key_players": [
       "Penrice",
       "Bouanani"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Man Utd consider move for England striker Toney",
-    "url": "https://www.bbc.com/sport/football/articles/cmx2240r5p43o",
-    "category": "transfer",
-    "emoji_tag": "🔴",
-    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Man Utd consider move for England striker Toney",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 2,
-    "gossip_label": "野史流言",
-    "key_players": [
-      "Man Utd",
-      "England",
-      "Toney"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Six members of Maradona's medical team guilty of contributing to his death",
-    "url": "https://www.bbc.com/news/articles/cq9vvpgzyl84o",
-    "category": "transfer",
-    "emoji_tag": "⚽",
-    "core_event": "据 BBC Sport，双方谈判进入最终阶段，签约进展顺利。Six members of Maradona's medical team guilty of contributing to his death",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 4,
-    "gossip_label": "接近官宣",
-    "key_players": [
-      "Maradona"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Northampton sign son of former Arsenal midfielder Edu",
-    "url": "https://www.bbc.com/sport/football/articles/cw5yy01nvrp3o",
-    "category": "transfer",
-    "emoji_tag": "🔴",
-    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Northampton sign son of former Arsenal midfielder Edu",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 2,
-    "gossip_label": "野史流言",
-    "key_players": [
-      "Northampton",
-      "Arsenal"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
-    "url": "https://www.bbc.com/sport/football/articles/cq1md4r181pvo",
-    "category": "match_report",
-    "emoji_tag": "🔵",
-    "core_event": "来自 BBC Sport 的赛事报道。It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "World Cup",
-      "Qatar",
-      "Saudi Arabia"
     ]
   },
   {
@@ -210,30 +195,79 @@
   },
   {
     "source": "BBC Sport",
-    "title": "Which Premier League players are close to yellow-card suspensions?",
-    "url": "https://www.bbc.com/sport/articles/cr3wj7wg35pxo",
-    "category": "injury",
-    "emoji_tag": "⚽",
-    "core_event": "BBC Sport 报道了这一伤病 / 停赛动态。Which Premier League players are close to yellow-card suspensions?",
-    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Which Premier League"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "Premier League top scorers Who is leading race for the golden boot?",
-    "url": "https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot",
+    "title": "State of play as European football enters winter break",
+    "url": "https://www.bbc.com/sport/football/articles/c6800ekrn2j1o",
     "category": "match_report",
-    "emoji_tag": "⚽",
-    "core_event": "来自 The Guardian 的赛事报道。Premier League top scorers Who is leading race for the golden boot?",
+    "emoji_tag": "🔵",
+    "core_event": "来自 BBC Sport 的赛事报道。State of play as European football enters winter break",
     "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Premier League"
+      "State",
+      "European"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+    "url": "https://www.bbc.com/sport/football/articles/cq1md4r181pvo",
+    "category": "match_report",
+    "emoji_tag": "🔵",
+    "core_event": "来自 BBC Sport 的赛事报道。It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "World Cup",
+      "Qatar",
+      "Saudi Arabia"
+    ]
+  },
+  {
+    "source": "The Guardian",
+    "title": "Football Weekly What’s Barry’s final mince pie count? It’s the Christmas mailbag",
+    "url": "https://www.theguardian.com/football/audio/2026/dec/24/whats-barrys-final-mince-pie-count-its-the-christmas-mailbag-football-weekly",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 The Guardian 的赛事报道。Football Weekly What’s Barry’s final mince pie count? It’s the Christmas mailbag",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Football Weekly What",
+      "Barry",
+      "Christmas"
+    ]
+  },
+  {
+    "source": "The Guardian",
+    "title": "United, take heart The teams bottom on Christmas Day who beat the drop",
+    "url": "https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 The Guardian 的赛事报道。United, take heart The teams bottom on Christmas Day who beat the drop",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "United",
+      "Christmas Day"
+    ]
+  },
+  {
+    "source": "The Guardian",
+    "title": "Tom Garry Chelsea decide the best option to replace Kerr … is to sign Kerr",
+    "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
+    "category": "transfer",
+    "emoji_tag": "🔵",
+    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。Tom Garry Chelsea decide the best option to replace Kerr … is to sign Kerr",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
+    "key_players": [
+      "Tom Garry Chelsea",
+      "Kerr"
     ]
   },
   {
@@ -253,64 +287,59 @@
   },
   {
     "source": "The Guardian",
-    "title": "Ange Postecoglou wins trophy in first season with Al-Nassr as Ronaldo scores penalty",
-    "url": "https://www.theguardian.com/football/2026/dec/24/australian-ange-postecoglou-trophy-al-nassr-saudi-super-cup-ronaldo-scores-penalty",
-    "category": "match_report",
+    "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
+    "url": "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager",
+    "category": "transfer",
     "emoji_tag": "⚽",
-    "core_event": "来自 The Guardian 的赛事报道。Ange Postecoglou wins trophy in first season with Al-Nassr as Ronaldo scores penalty",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
+    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。Ipswich pull plug on Anthony Barry move and resume search for new manager",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
     "key_players": [
-      "Ange Postecoglou",
-      "Nassr",
-      "Ronaldo"
+      "Ipswich",
+      "Anthony Barry"
     ]
   },
   {
     "source": "The Guardian",
-    "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
-    "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+    "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+    "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+    "category": "transfer",
+    "emoji_tag": "⚽",
+    "core_event": "据 The Guardian，双方谈判进入最终阶段，签约进展顺利。Fear among doctors after AI found to abandon medical advice as patients push back",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 4,
+    "gossip_label": "接近官宣",
+    "key_players": [
+      "Fear"
+    ]
+  },
+  {
+    "source": "The Guardian",
+    "title": "When the US banned Christmas",
+    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/24/colonial-massachusetts-christmas-ban-history",
     "category": "injury",
-    "emoji_tag": "🔴",
-    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+    "emoji_tag": "⚽",
+    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。When the US banned Christmas",
     "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Premier League",
-      "Iraola",
-      "Ngumoha Bayern",
-      "Arteta"
+      "Christmas"
     ]
   },
   {
     "source": "The Guardian",
-    "title": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
-    "url": "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations",
-    "category": "transfer",
+    "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
+    "category": "injury",
     "emoji_tag": "⚽",
-    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 2,
-    "gossip_label": "野史流言",
+    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。Two men found dead after bodies of three children located in search for missing boat off Tasmania",
+    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
+    "gossip_rating": null,
+    "gossip_label": null,
     "key_players": [
-      "New York Cosmos"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
-    "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
-    "category": "transfer",
-    "emoji_tag": "⚽",
-    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 2,
-    "gossip_label": "野史流言",
-    "key_players": [
-      "Russell Hoult",
-      "West Brom"
+      "Tasmania"
     ]
   }
 ]
