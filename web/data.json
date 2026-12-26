@@ -1,6 +1,34 @@
 [
   {
     "source": "BBC Sport",
+    "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+    "url": "https://www.bbc.com/sport/football/articles/c6pqr0xz1zzeo",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 BBC Sport 的赛事报道。Who will be football's winners and losers in 2027? BBC Sport predictions",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Sport"
+    ]
+  },
+  {
+    "source": "BBC Sport",
+    "title": "66 goals in 10 games - the most remarkable day in English football history?",
+    "url": "https://www.bbc.com/sport/football/articles/cm4gny51z92yo",
+    "category": "match_report",
+    "emoji_tag": "⚽",
+    "core_event": "来自 BBC Sport 的赛事报道。66 goals in 10 games - the most remarkable day in English football history?",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "English"
+    ]
+  },
+  {
+    "source": "BBC Sport",
     "title": "Barry to remain with England as Ipswich move off",
     "url": "https://www.bbc.com/sport/football/articles/c674480gm220o",
     "category": "transfer",
@@ -13,20 +41,6 @@
       "Barry",
       "England",
       "Ipswich"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-    "url": "https://www.bbc.com/sport/football/articles/c6pqr0xz1zzeo",
-    "category": "match_report",
-    "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。Who will be football's winners and losers in 2027? BBC Sport predictions",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Sport"
     ]
   },
   {
@@ -79,18 +93,16 @@
   },
   {
     "source": "BBC Sport",
-    "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
-    "url": "https://www.bbc.com/sport/football/articles/cqm22yl2gp78o",
-    "category": "injury",
+    "title": "The lost art of nicknames, and why Brazilians are dropping them",
+    "url": "https://www.bbc.com/sport/football/articles/ck987n03gqyvo",
+    "category": "match_report",
     "emoji_tag": "⚽",
-    "core_event": "BBC Sport 报道了这一伤病 / 停赛动态。Ekitike, Bradley recovery 'slower than expected' - Iraola",
-    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
+    "core_event": "来自 BBC Sport 的赛事报道。The lost art of nicknames, and why Brazilians are dropping them",
+    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Ekitike",
-      "Bradley",
-      "Iraola"
+      "Brazilians"
     ]
   },
   {
@@ -110,16 +122,18 @@
   },
   {
     "source": "BBC Sport",
-    "title": "The lost art of nicknames, and why Brazilians are dropping them",
-    "url": "https://www.bbc.com/sport/football/articles/ck987n03gqyvo",
-    "category": "match_report",
+    "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
+    "url": "https://www.bbc.com/sport/football/articles/cqm22yl2gp78o",
+    "category": "injury",
     "emoji_tag": "⚽",
-    "core_event": "来自 BBC Sport 的赛事报道。The lost art of nicknames, and why Brazilians are dropping them",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
+    "core_event": "BBC Sport 报道了这一伤病 / 停赛动态。Ekitike, Bradley recovery 'slower than expected' - Iraola",
+    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Brazilians"
+      "Ekitike",
+      "Bradley",
+      "Iraola"
     ]
   },
   {
@@ -139,6 +153,20 @@
   },
   {
     "source": "BBC Sport",
+    "title": "Life as a Wag in the transfer window",
+    "url": "https://www.bbc.com/sport/football/articles/cx2jpgj24vlo",
+    "category": "transfer",
+    "emoji_tag": "💰",
+    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Life as a Wag in the transfer window",
+    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
+    "key_players": [
+      "Life"
+    ]
+  },
+  {
+    "source": "BBC Sport",
     "title": "The part-timers who won three Wembley finals in a row",
     "url": "https://www.bbc.com/sport/football/articles/c6y4z21xelk4o",
     "category": "match_report",
@@ -153,20 +181,6 @@
   },
   {
     "source": "BBC Sport",
-    "title": "Arsenal had more than 20 players on shortlist to capitalise on title win",
-    "url": "https://www.bbc.com/sport/football/articles/cz7z09v9pp1o",
-    "category": "match_report",
-    "emoji_tag": "🔴",
-    "core_event": "来自 BBC Sport 的赛事报道。Arsenal had more than 20 players on shortlist to capitalise on title win",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Arsenal"
-    ]
-  },
-  {
-    "source": "BBC Sport",
     "title": "73 goals from dropping deep - we ask Kane to break down how he did it",
     "url": "https://www.bbc.com/sport/articles/cx2z7rjn2p2o",
     "category": "match_report",
@@ -177,20 +191,6 @@
     "gossip_label": null,
     "key_players": [
       "Kane"
-    ]
-  },
-  {
-    "source": "BBC Sport",
-    "title": "Life as a Wag in the transfer window",
-    "url": "https://www.bbc.com/sport/football/articles/cx2jpgj24vlo",
-    "category": "transfer",
-    "emoji_tag": "💰",
-    "core_event": "BBC Sport 披露这一转会传言，可靠度有待核实。Life as a Wag in the transfer window",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 2,
-    "gossip_label": "野史流言",
-    "key_players": [
-      "Life"
     ]
   },
   {
@@ -226,22 +226,6 @@
   },
   {
     "source": "The Guardian",
-    "title": "Football Weekly What’s Barry’s final mince pie count? It’s the Christmas mailbag",
-    "url": "https://www.theguardian.com/football/audio/2026/dec/24/whats-barrys-final-mince-pie-count-its-the-christmas-mailbag-football-weekly",
-    "category": "match_report",
-    "emoji_tag": "⚽",
-    "core_event": "来自 The Guardian 的赛事报道。Football Weekly What’s Barry’s final mince pie count? It’s the Christmas mailbag",
-    "tactical_financial_impact": "本场比赛结果将对积分榜格局产生影响，需关注后续赛程安排。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Football Weekly What",
-      "Barry",
-      "Christmas"
-    ]
-  },
-  {
-    "source": "The Guardian",
     "title": "United, take heart The teams bottom on Christmas Day who beat the drop",
     "url": "https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league",
     "category": "match_report",
@@ -253,21 +237,6 @@
     "key_players": [
       "United",
       "Christmas Day"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "Tom Garry Chelsea decide the best option to replace Kerr … is to sign Kerr",
-    "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
-    "category": "transfer",
-    "emoji_tag": "🔵",
-    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。Tom Garry Chelsea decide the best option to replace Kerr … is to sign Kerr",
-    "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 2,
-    "gossip_label": "野史流言",
-    "key_players": [
-      "Tom Garry Chelsea",
-      "Kerr"
     ]
   },
   {
@@ -287,59 +256,79 @@
   },
   {
     "source": "The Guardian",
-    "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
-    "url": "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager",
+    "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+    "url": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+    "category": "injury",
+    "emoji_tag": "🔴",
+    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+    "tactical_financial_impact": "球员伤势尚未明朗，主帅需在赛前做好两手准备，保持战术弹性。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Iraola",
+      "Szoboszlai",
+      "Liverpool"
+    ]
+  },
+  {
+    "source": "The Guardian",
+    "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+    "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
     "category": "transfer",
     "emoji_tag": "⚽",
-    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。Ipswich pull plug on Anthony Barry move and resume search for new manager",
+    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
     "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
     "gossip_rating": 2,
     "gossip_label": "野史流言",
     "key_players": [
-      "Ipswich",
-      "Anthony Barry"
+      "Aaron Ramsey",
+      "Bristol City"
     ]
   },
   {
     "source": "The Guardian",
-    "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
-    "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+    "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+    "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+    "category": "injury",
+    "emoji_tag": "⚽",
+    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。Nato to bolster defences after suspected Russian missile shot down over Finland",
+    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
+    "gossip_rating": null,
+    "gossip_label": null,
+    "key_players": [
+      "Nato",
+      "Russian",
+      "Finland"
+    ]
+  },
+  {
+    "source": "The Guardian",
+    "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
     "category": "transfer",
     "emoji_tag": "⚽",
-    "core_event": "据 The Guardian，双方谈判进入最终阶段，签约进展顺利。Fear among doctors after AI found to abandon medical advice as patients push back",
+    "core_event": "The Guardian 披露这一转会传言，可靠度有待核实。Iran designates Australian Navy as terrorist organisation in political retaliation",
     "tactical_financial_impact": "此次引援将直接影响球队阵容深度和战术灵活性，具体影响视价格和球员定位而定。",
-    "gossip_rating": 4,
-    "gossip_label": "接近官宣",
+    "gossip_rating": 2,
+    "gossip_label": "野史流言",
     "key_players": [
-      "Fear"
+      "Iran",
+      "Australian Navy"
     ]
   },
   {
     "source": "The Guardian",
-    "title": "When the US banned Christmas",
-    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/24/colonial-massachusetts-christmas-ban-history",
+    "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+    "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
     "category": "injury",
     "emoji_tag": "⚽",
-    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。When the US banned Christmas",
+    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。Dutch court bans sale of Meta smart glasses over personal privacy concerns",
     "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
     "gossip_rating": null,
     "gossip_label": null,
     "key_players": [
-      "Christmas"
-    ]
-  },
-  {
-    "source": "The Guardian",
-    "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
-    "url": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
-    "category": "injury",
-    "emoji_tag": "⚽",
-    "core_event": "The Guardian 报道了这一伤病 / 停赛动态。Two men found dead after bodies of three children located in search for missing boat off Tasmania",
-    "tactical_financial_impact": "伤病将影响球队短期人员配置，主帅需在接下来的赛程中合理轮换。",
-    "gossip_rating": null,
-    "gossip_label": null,
-    "key_players": [
-      "Tasmania"
+      "Dutch",
+      "Meta"
     ]
   }
 ]
